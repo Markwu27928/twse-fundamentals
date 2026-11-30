@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T14:39:40+00:00",
+ "generated_at": "2026-11-30T10:54:43+00:00",
  "errors": [],
  "markets": {
   "上市": {
@@ -42,7 +42,7 @@
       "已發行普通股數或TDR原股發行股數"
      ],
      "sample": {
-      "出表日期": "1151126",
+      "出表日期": "1151129",
       "公司代號": "1101",
       "公司名稱": "臺灣水泥股份有限公司",
       "公司簡稱": "台泥",
@@ -116,7 +116,7 @@
       "基本每股盈餘（元）"
      ],
      "sample": {
-      "出表日期": "1151127",
+      "出表日期": "1151130",
       "年度": "115",
       "季別": "3",
       "公司代號": "1101",
@@ -151,7 +151,7 @@
       "基本每股盈餘（元）": "0.63"
      },
      "code_key": "公司代號",
-     "matched_companies": 1083
+     "matched_companies": 1085
     },
     "balance": {
      "rows": 1053,
@@ -184,7 +184,7 @@
       "每股參考淨值"
      ],
      "sample": {
-      "出表日期": "1151127",
+      "出表日期": "1151130",
       "年度": "115",
       "季別": "3",
       "公司代號": "1101",
@@ -212,7 +212,7 @@
       "每股參考淨值": "31.24"
      },
      "code_key": "公司代號",
-     "matched_companies": 1083
+     "matched_companies": 1085
     },
     "income_mim": {
      "rows": 4,
@@ -240,7 +240,7 @@
       "基本每股盈餘（元）"
      ],
      "sample": {
-      "出表日期": "1151127",
+      "出表日期": "1151130",
       "年度": "115",
       "季別": "3",
       "公司代號": "1409",
@@ -294,7 +294,7 @@
       "基本每股盈餘（元）"
      ],
      "sample": {
-      "出表日期": "1151127",
+      "出表日期": "1151130",
       "年度": "115",
       "季別": "3",
       "公司代號": "2801",
@@ -352,7 +352,7 @@
       "基本每股盈餘（元）"
      ],
      "sample": {
-      "出表日期": "1151127",
+      "出表日期": "1151130",
       "年度": "115",
       "季別": "3",
       "公司代號": "2855",
@@ -381,7 +381,7 @@
      "code_key": "公司代號"
     },
     "income_fh": {
-     "rows": 8,
+     "rows": 10,
      "keys": [
       "出表日期",
       "年度",
@@ -410,7 +410,7 @@
       "基本每股盈餘（元）"
      ],
      "sample": {
-      "出表日期": "1151127",
+      "出表日期": "1151130",
       "年度": "115",
       "季別": "3",
       "公司代號": "2880",
@@ -469,7 +469,7 @@
       "基本每股盈餘（元）"
      ],
      "sample": {
-      "出表日期": "1151127",
+      "出表日期": "1151130",
       "年度": "115",
       "季別": "3",
       "公司代號": "2816",
@@ -528,7 +528,7 @@
       "每股參考淨值"
      ],
      "sample": {
-      "出表日期": "1151127",
+      "出表日期": "1151130",
       "年度": "115",
       "季別": "3",
       "公司代號": "1409",
@@ -625,7 +625,7 @@
       "每股參考淨值"
      ],
      "sample": {
-      "出表日期": "1151127",
+      "出表日期": "1151130",
       "年度": "115",
       "季別": "3",
       "公司代號": "2801",
@@ -723,7 +723,7 @@
       "每股參考淨值"
      ],
      "sample": {
-      "出表日期": "1151127",
+      "出表日期": "1151130",
       "年度": "115",
       "季別": "3",
       "公司代號": "2855",
@@ -753,7 +753,7 @@
      "code_key": "公司代號"
     },
     "balance_fh": {
-     "rows": 8,
+     "rows": 10,
      "keys": [
       "出表日期",
       "年度",
@@ -818,7 +818,7 @@
       "每股參考淨值"
      ],
      "sample": {
-      "出表日期": "1151127",
+      "出表日期": "1151130",
       "年度": "115",
       "季別": "3",
       "公司代號": "2880",
@@ -944,7 +944,7 @@
       "每股參考淨值"
      ],
      "sample": {
-      "出表日期": "1151127",
+      "出表日期": "1151130",
       "年度": "115",
       "季別": "3",
       "公司代號": "2816",
@@ -1057,13 +1057,13 @@
      "sample": {
       "證券代號": "1101",
       "證券名稱": "台泥",
-      "收盤價": "25.05",
-      "殖利率(%)": "3.19",
+      "收盤價": "25.55",
+      "殖利率(%)": "3.13",
       "股利年度": 114,
-      "本益比": "71.57",
-      "股價淨值比": "0.80",
+      "本益比": "73.00",
+      "股價淨值比": "0.82",
       "財報年/季": "115/3",
-      "Date": "1151127"
+      "Date": "1151130"
      },
      "code_key": "證券代號",
      "matched_companies": 1088
@@ -1092,21 +1092,21 @@
      "sample": {
       "證券代號": "00400A",
       "證券名稱": "主動國泰動能高息",
-      "成交股數": "23,581,354",
-      "成交筆數": "3,785",
-      "成交金額": "261,313,302",
-      "開盤價": "11.22",
-      "最高價": "11.22",
-      "最低價": "10.96",
-      "收盤價": "11.03",
-      "漲跌(+/-)": "<p style= color:green>-</p>",
-      "漲跌價差": "-0.14",
-      "最後揭示買價": "11.02",
-      "最後揭示買量": "24",
-      "最後揭示賣價": "11.03",
-      "最後揭示賣量": "747",
+      "成交股數": "51,210,909",
+      "成交筆數": "6,003",
+      "成交金額": "594,344,282",
+      "開盤價": "11.49",
+      "最高價": "11.81",
+      "最低價": "11.36",
+      "收盤價": "11.75",
+      "漲跌(+/-)": "<p style= color:red>+</p>",
+      "漲跌價差": "0.72",
+      "最後揭示買價": "11.74",
+      "最後揭示買量": "94",
+      "最後揭示賣價": "11.75",
+      "最後揭示賣量": "132",
       "本益比": "0.00",
-      "Date": "1151127"
+      "Date": "1151130"
      },
      "code_key": "證券代號",
      "matched_companies": 1088
@@ -1137,85 +1137,85 @@
     "year": {
      "source": "income",
      "matched_key": "年度",
-     "filled": 1083,
-     "base": 1083,
+     "filled": 1085,
+     "base": 1085,
      "rate": 1.0
     },
     "season": {
      "source": "income",
      "matched_key": "季別",
-     "filled": 1083,
-     "base": 1083,
+     "filled": 1085,
+     "base": 1085,
      "rate": 1.0
     },
     "revenue": {
      "source": "income",
      "matched_key": "營業收入",
-     "filled": 1073,
-     "base": 1083,
+     "filled": 1075,
+     "base": 1085,
      "rate": 0.991
     },
     "gross_profit": {
      "source": "income",
      "matched_key": "營業毛利（毛損）淨額",
      "filled": 1053,
-     "base": 1083,
-     "rate": 0.972
+     "base": 1085,
+     "rate": 0.971
     },
     "op_income": {
      "source": "income",
      "matched_key": "營業利益（損失）",
      "filled": 1061,
-     "base": 1083,
-     "rate": 0.98
+     "base": 1085,
+     "rate": 0.978
     },
     "net_income": {
      "source": "income",
      "matched_key": "本期淨利（淨損）",
-     "filled": 1083,
-     "base": 1083,
+     "filled": 1085,
+     "base": 1085,
      "rate": 1.0
     },
     "eps": {
      "source": "income",
      "matched_key": "基本每股盈餘（元）",
-     "filled": 1083,
-     "base": 1083,
+     "filled": 1085,
+     "base": 1085,
      "rate": 1.0
     },
     "total_assets": {
      "source": "balance",
      "matched_key": "資產總計",
-     "filled": 1083,
-     "base": 1083,
+     "filled": 1085,
+     "base": 1085,
      "rate": 1.0
     },
     "total_liab": {
      "source": "balance",
      "matched_key": "負債總計",
-     "filled": 1083,
-     "base": 1083,
+     "filled": 1085,
+     "base": 1085,
      "rate": 1.0
     },
     "cur_assets": {
      "source": "balance",
      "matched_key": "流動資產",
      "filled": 1060,
-     "base": 1083,
-     "rate": 0.979
+     "base": 1085,
+     "rate": 0.977
     },
     "cur_liab": {
      "source": "balance",
      "matched_key": "流動負債",
      "filled": 1060,
-     "base": 1083,
-     "rate": 0.979
+     "base": 1085,
+     "rate": 0.977
     },
     "equity": {
      "source": "balance",
      "matched_key": "權益總計",
-     "filled": 1083,
-     "base": 1083,
+     "filled": 1085,
+     "base": 1085,
      "rate": 1.0
     },
     "rev_yoy": {
@@ -1277,9 +1277,9 @@
     "price": {
      "source": "price",
      "matched_key": "收盤價",
-     "filled": 1087,
+     "filled": 1083,
      "base": 1088,
-     "rate": 0.999
+     "rate": 0.995
     },
     "trade_value": {
      "source": "price",
@@ -1298,9 +1298,9 @@
    },
    "companies": 1088,
    "change_sign": {
-    "up": 438,
-    "down": 551,
-    "flat": 99
+    "up": 788,
+    "down": 235,
+    "flat": 65
    },
    "fs_formats": {
     "ci": 1053,
@@ -1308,19 +1308,17 @@
     "basi": 10,
     "ins": 5,
     "bd": 3,
-    "fh": 8,
-    "無財報": 5
+    "fh": 10,
+    "無財報": 3
    },
    "no_statement": [
     "2881 富邦金",
     "2882 國泰金",
-    "2884 玉山金",
-    "2887 台新新光金",
-    "2892 第一金"
+    "2887 台新新光金"
    ],
    "twse_source": {
-    "price": "網站盤後 1151127",
-    "valuation": "網站盤後 1151127"
+    "price": "網站盤後 1151130",
+    "valuation": "網站盤後 1151130"
    }
   },
   "上櫃": {
@@ -1362,7 +1360,7 @@
       "IssueShares"
      ],
      "sample": {
-      "Date": "1151127",
+      "Date": "1151129",
       "SecuritiesCompanyCode": "1240",
       "CompanyName": "茂生農經股份有限公司",
       "CompanyAbbreviation": "茂生農經",
@@ -1435,7 +1433,7 @@
       "基本每股盈餘（元）"
      ],
      "sample": {
-      "Date": "1151127",
+      "Date": "1151130",
       "Year": "115",
       "Season": "3",
       "SecuritiesCompanyCode": "1240",
@@ -1503,7 +1501,7 @@
       "每股參考淨值"
      ],
      "sample": {
-      "Date": "1151127",
+      "Date": "1151130",
       "年度": "115",
       "季別": "3",
       "SecuritiesCompanyCode": "1240",
@@ -1559,7 +1557,7 @@
       "基本每股盈餘（元）"
      ],
      "sample": {
-      "Date": "1151127",
+      "Date": "1151130",
       "Year": "",
       "Season": "",
       "SecuritiesCompanyCode": "",
@@ -1613,7 +1611,7 @@
       "基本每股盈餘（元）"
      ],
      "sample": {
-      "Date": "1151127",
+      "Date": "1151130",
       "Year": "",
       "Season": "",
       "SecuritiesCompanyCode": "",
@@ -1671,7 +1669,7 @@
       "基本每股盈餘（元）"
      ],
      "sample": {
-      "Date": "1151127",
+      "Date": "1151130",
       "年度": "115",
       "季別": "3",
       "公司代號": "5864",
@@ -1729,7 +1727,7 @@
       "基本每股盈餘（元）"
      ],
      "sample": {
-      "出表日期": "1151127",
+      "出表日期": "1151130",
       "年度": "",
       "季別": "",
       "公司代號": "",
@@ -1788,7 +1786,7 @@
       "基本每股盈餘（元）"
      ],
      "sample": {
-      "Date": "1151127",
+      "Date": "1151130",
       "Year": "",
       "Season": "",
       "SecuritiesCompanyCode": "",
@@ -1942,7 +1940,7 @@
       "每股參考淨值"
      ],
      "sample": {
-      "出表日期": "1151127",
+      "出表日期": "1151130",
       "年度": "",
       "季別": "",
       "公司代號": "",
@@ -2040,7 +2038,7 @@
       "每股參考淨值"
      ],
      "sample": {
-      "出表日期": "1151127",
+      "出表日期": "1151130",
       "年度": "115",
       "季別": "3",
       "公司代號": "5864",
@@ -2135,7 +2133,7 @@
       "每股參考淨值"
      ],
      "sample": {
-      "Date": "1151127",
+      "Date": "1151130",
       "Year": "",
       "Season": "",
       "SecuritiesCompanyCode": "",
@@ -2347,7 +2345,7 @@
      "matched_companies": 898
     },
     "valuation": {
-     "rows": 895,
+     "rows": 896,
      "keys": [
       "Date",
       "SecuritiesCompanyCode",
@@ -2358,19 +2356,19 @@
       "PriceBookRatio"
      ],
      "sample": {
-      "Date": "1151127",
+      "Date": "1151130",
       "SecuritiesCompanyCode": "1240",
       "CompanyName": "茂生農經",
-      "PriceEarningRatio": "11.20",
+      "PriceEarningRatio": "11.30",
       "DividendPerShare": "0.50000000",
-      "YieldRatio": "0.97",
-      "PriceBookRatio": "1.58"
+      "YieldRatio": "0.96",
+      "PriceBookRatio": "1.59"
      },
      "code_key": "SecuritiesCompanyCode",
-     "matched_companies": 895
+     "matched_companies": 896
     },
     "price": {
-     "rows": 13690,
+     "rows": 13700,
      "keys": [
       "Date",
       "SecuritiesCompanyCode",
@@ -2392,27 +2390,27 @@
       "NextLimitDown"
      ],
      "sample": {
-      "Date": "1151127",
+      "Date": "1151130",
       "SecuritiesCompanyCode": "00411A",
       "CompanyName": "主動統一前沿科技",
-      "Close": "8.31",
-      "Change": "+0.11",
-      "Open": "8.15",
-      "High": "8.31",
-      "Low": "8.12",
-      "Average": "8.23",
-      "TradingShares": "1994502",
-      "TransactionAmount": "16408919",
-      "TransactionNumber": "495",
-      "LatestBidPrice": "8.30",
-      "LatesAskPrice": "8.31",
+      "Close": "8.48",
+      "Change": "+0.17",
+      "Open": "8.37",
+      "High": "8.51",
+      "Low": "8.37",
+      "Average": "8.45",
+      "TradingShares": "5417625",
+      "TransactionAmount": "45805349",
+      "TransactionNumber": "699",
+      "LatestBidPrice": "8.48",
+      "LatesAskPrice": "8.49",
       "Capitals": "483076000",
-      "NextReferencePrice": "8.31",
+      "NextReferencePrice": "8.48",
       "NextLimitUp": "9999.95",
       "NextLimitDown": "0.01"
      },
      "code_key": "SecuritiesCompanyCode",
-     "matched_companies": 896
+     "matched_companies": 897
     }
    },
    "fields": {
@@ -2560,50 +2558,50 @@
      "source": "valuation",
      "matched_key": "PriceEarningRatio",
      "filled": 671,
-     "base": 895,
-     "rate": 0.75
+     "base": 896,
+     "rate": 0.749
     },
     "pb": {
      "source": "valuation",
      "matched_key": "PriceBookRatio",
-     "filled": 895,
-     "base": 895,
+     "filled": 896,
+     "base": 896,
      "rate": 1.0
     },
     "dy": {
      "source": "valuation",
      "matched_key": "YieldRatio",
-     "filled": 895,
-     "base": 895,
+     "filled": 896,
+     "base": 896,
      "rate": 1.0
     },
     "price": {
      "source": "price",
      "matched_key": "Close",
-     "filled": 862,
-     "base": 896,
-     "rate": 0.962
+     "filled": 876,
+     "base": 897,
+     "rate": 0.977
     },
     "trade_value": {
      "source": "price",
      "matched_key": "TransactionAmount",
-     "filled": 896,
-     "base": 896,
+     "filled": 897,
+     "base": 897,
      "rate": 1.0
     },
     "change": {
      "source": "price",
      "matched_key": "Change",
-     "filled": 862,
-     "base": 896,
-     "rate": 0.962
+     "filled": 876,
+     "base": 897,
+     "rate": 0.977
     }
    },
    "companies": 899,
    "change_sign": {
-    "up": 262,
-    "down": 524,
-    "flat": 76
+    "up": 693,
+    "down": 138,
+    "flat": 45
    },
    "fs_formats": {
     "ci": 892,
