@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T21:53:22+00:00",
+ "generated_at": "2026-12-22T17:15:27+00:00",
  "errors": [],
  "markets": {
   "上市": {
@@ -1042,55 +1042,73 @@
      "matched_companies": 1088
     },
     "valuation": {
-     "rows": 1091,
+     "rows": 1092,
      "keys": [
-      "Date",
-      "Code",
-      "Name",
-      "PEratio",
-      "DividendYield",
-      "PBratio"
+      "證券代號",
+      "證券名稱",
+      "收盤價",
+      "殖利率(%)",
+      "股利年度",
+      "本益比",
+      "股價淨值比",
+      "財報年/季",
+      "Date"
      ],
      "sample": {
-      "Date": "1151221",
-      "Code": "1101",
-      "Name": "台泥",
-      "PEratio": "68.43",
-      "DividendYield": "3.34",
-      "PBratio": "0.77"
+      "證券代號": "1101",
+      "證券名稱": "台泥",
+      "收盤價": "23.65",
+      "殖利率(%)": "3.38",
+      "股利年度": 114,
+      "本益比": "67.57",
+      "股價淨值比": "0.76",
+      "財報年/季": "115/3",
+      "Date": "1151222"
      },
-     "code_key": "Code",
+     "code_key": "證券代號",
      "matched_companies": 1091
     },
     "price": {
-     "rows": 1405,
+     "rows": 1406,
      "keys": [
-      "Date",
-      "Code",
-      "Name",
-      "TradeVolume",
-      "TradeValue",
-      "OpeningPrice",
-      "HighestPrice",
-      "LowestPrice",
-      "ClosingPrice",
-      "Change",
-      "Transaction"
+      "證券代號",
+      "證券名稱",
+      "成交股數",
+      "成交筆數",
+      "成交金額",
+      "開盤價",
+      "最高價",
+      "最低價",
+      "收盤價",
+      "漲跌(+/-)",
+      "漲跌價差",
+      "最後揭示買價",
+      "最後揭示買量",
+      "最後揭示賣價",
+      "最後揭示賣量",
+      "本益比",
+      "Date"
      ],
      "sample": {
-      "Date": "1151221",
-      "Code": "00400A",
-      "Name": "主動國泰動能高息",
-      "TradeVolume": "34119438",
-      "TradeValue": "376181650",
-      "OpeningPrice": "11.06",
-      "HighestPrice": "11.11",
-      "LowestPrice": "10.90",
-      "ClosingPrice": "11.04",
-      "Change": "0.1700",
-      "Transaction": "3991"
+      "證券代號": "00400A",
+      "證券名稱": "主動國泰動能高息",
+      "成交股數": "29,548,786",
+      "成交筆數": "3,984",
+      "成交金額": "322,423,634",
+      "開盤價": "10.90",
+      "最高價": "11.13",
+      "最低價": "10.63",
+      "收盤價": "10.65",
+      "漲跌(+/-)": "<p style= color:green>-</p>",
+      "漲跌價差": "-0.39",
+      "最後揭示買價": "10.65",
+      "最後揭示買量": "214",
+      "最後揭示賣價": "10.66",
+      "最後揭示賣量": "26",
+      "本益比": "0.00",
+      "Date": "1151222"
      },
-     "code_key": "Code",
+     "code_key": "證券代號",
      "matched_companies": 1091
     }
    },
@@ -1237,42 +1255,42 @@
     },
     "pe": {
      "source": "valuation",
-     "matched_key": "PEratio",
+     "matched_key": "本益比",
      "filled": 880,
      "base": 1091,
      "rate": 0.807
     },
     "pb": {
      "source": "valuation",
-     "matched_key": "PBratio",
+     "matched_key": "股價淨值比",
      "filled": 1091,
      "base": 1091,
      "rate": 1.0
     },
     "dy": {
      "source": "valuation",
-     "matched_key": "DividendYield",
-     "filled": 855,
+     "matched_key": "殖利率(%)",
+     "filled": 1091,
      "base": 1091,
-     "rate": 0.784
+     "rate": 1.0
     },
     "price": {
      "source": "price",
-     "matched_key": "ClosingPrice",
-     "filled": 1087,
+     "matched_key": "收盤價",
+     "filled": 1083,
      "base": 1091,
-     "rate": 0.996
+     "rate": 0.993
     },
     "trade_value": {
      "source": "price",
-     "matched_key": "TradeValue",
+     "matched_key": "成交金額",
      "filled": 1091,
      "base": 1091,
      "rate": 1.0
     },
     "change": {
      "source": "price",
-     "matched_key": "Change",
+     "matched_key": "漲跌價差",
      "filled": 1091,
      "base": 1091,
      "rate": 1.0
@@ -1280,9 +1298,9 @@
    },
    "companies": 1091,
    "change_sign": {
-    "up": 868,
-    "down": 157,
-    "flat": 66
+    "up": 453,
+    "down": 522,
+    "flat": 116
    },
    "fs_formats": {
     "ci": 1056,
@@ -1294,8 +1312,8 @@
    },
    "no_statement": [],
    "twse_source": {
-    "price": "開放資料 1151221",
-    "valuation": "開放資料 1151221"
+    "price": "網站盤後 1151222",
+    "valuation": "網站盤後 1151222"
    }
   },
   "上櫃": {
@@ -1337,7 +1355,7 @@
       "IssueShares"
      ],
      "sample": {
-      "Date": "1151221",
+      "Date": "1151222",
       "SecuritiesCompanyCode": "1240",
       "CompanyName": "茂生農經股份有限公司",
       "CompanyAbbreviation": "茂生農經",
@@ -1410,7 +1428,7 @@
       "基本每股盈餘（元）"
      ],
      "sample": {
-      "Date": "1151221",
+      "Date": "1151222",
       "Year": "115",
       "Season": "3",
       "SecuritiesCompanyCode": "1240",
@@ -1478,7 +1496,7 @@
       "每股參考淨值"
      ],
      "sample": {
-      "Date": "1151221",
+      "Date": "1151222",
       "年度": "115",
       "季別": "3",
       "SecuritiesCompanyCode": "1240",
@@ -1534,7 +1552,7 @@
       "基本每股盈餘（元）"
      ],
      "sample": {
-      "Date": "1151221",
+      "Date": "1151222",
       "Year": "",
       "Season": "",
       "SecuritiesCompanyCode": "",
@@ -1588,7 +1606,7 @@
       "基本每股盈餘（元）"
      ],
      "sample": {
-      "Date": "1151221",
+      "Date": "1151222",
       "Year": "",
       "Season": "",
       "SecuritiesCompanyCode": "",
@@ -1646,7 +1664,7 @@
       "基本每股盈餘（元）"
      ],
      "sample": {
-      "Date": "1151221",
+      "Date": "1151222",
       "年度": "115",
       "季別": "3",
       "公司代號": "5864",
@@ -1704,7 +1722,7 @@
       "基本每股盈餘（元）"
      ],
      "sample": {
-      "出表日期": "1151221",
+      "出表日期": "1151222",
       "年度": "",
       "季別": "",
       "公司代號": "",
@@ -1763,7 +1781,7 @@
       "基本每股盈餘（元）"
      ],
      "sample": {
-      "Date": "1151221",
+      "Date": "1151222",
       "Year": "",
       "Season": "",
       "SecuritiesCompanyCode": "",
@@ -1917,7 +1935,7 @@
       "每股參考淨值"
      ],
      "sample": {
-      "出表日期": "1151221",
+      "出表日期": "1151222",
       "年度": "",
       "季別": "",
       "公司代號": "",
@@ -2015,7 +2033,7 @@
       "每股參考淨值"
      ],
      "sample": {
-      "出表日期": "1151221",
+      "出表日期": "1151222",
       "年度": "115",
       "季別": "3",
       "公司代號": "5864",
@@ -2110,7 +2128,7 @@
       "每股參考淨值"
      ],
      "sample": {
-      "Date": "1151221",
+      "Date": "1151222",
       "Year": "",
       "Season": "",
       "SecuritiesCompanyCode": "",
@@ -2333,19 +2351,19 @@
       "PriceBookRatio"
      ],
      "sample": {
-      "Date": "1151221",
+      "Date": "1151222",
       "SecuritiesCompanyCode": "1240",
       "CompanyName": "茂生農經",
-      "PriceEarningRatio": "11.41",
+      "PriceEarningRatio": "11.30",
       "DividendPerShare": "0.50000000",
-      "YieldRatio": "0.95",
-      "PriceBookRatio": "1.61"
+      "YieldRatio": "0.96",
+      "PriceBookRatio": "1.59"
      },
      "code_key": "SecuritiesCompanyCode",
      "matched_companies": 899
     },
     "price": {
-     "rows": 13694,
+     "rows": 13771,
      "keys": [
       "Date",
       "SecuritiesCompanyCode",
@@ -2367,22 +2385,22 @@
       "NextLimitDown"
      ],
      "sample": {
-      "Date": "1151221",
+      "Date": "1151222",
       "SecuritiesCompanyCode": "00411A",
       "CompanyName": "主動統一前沿科技",
-      "Close": "9.89",
-      "Change": "+0.55",
-      "Open": "9.73",
-      "High": "9.90",
-      "Low": "9.71",
-      "Average": "9.82",
-      "TradingShares": "8599593",
-      "TransactionAmount": "84451624",
-      "TransactionNumber": "1609",
-      "LatestBidPrice": "9.88",
-      "LatesAskPrice": "9.89",
-      "Capitals": "474576000",
-      "NextReferencePrice": "9.89",
+      "Close": "9.68",
+      "Change": "-0.21 ",
+      "Open": "9.78",
+      "High": "9.84",
+      "Low": "9.68",
+      "Average": "9.74",
+      "TradingShares": "14144509",
+      "TransactionAmount": "137826864",
+      "TransactionNumber": "1001",
+      "LatestBidPrice": "9.68",
+      "LatesAskPrice": "9.69",
+      "Capitals": "475576000",
+      "NextReferencePrice": "9.68",
       "NextLimitUp": "99999.95",
       "NextLimitDown": "0.01"
      },
@@ -2555,9 +2573,9 @@
     "price": {
      "source": "price",
      "matched_key": "Close",
-     "filled": 875,
+     "filled": 858,
      "base": 900,
-     "rate": 0.972
+     "rate": 0.953
     },
     "trade_value": {
      "source": "price",
@@ -2569,16 +2587,16 @@
     "change": {
      "source": "price",
      "matched_key": "Change",
-     "filled": 875,
+     "filled": 858,
      "base": 900,
-     "rate": 0.972
+     "rate": 0.953
     }
    },
    "companies": 903,
    "change_sign": {
-    "up": 591,
-    "down": 223,
-    "flat": 61
+    "up": 380,
+    "down": 390,
+    "flat": 88
    },
    "fs_formats": {
     "ci": 896,
