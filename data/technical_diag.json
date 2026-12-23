@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:59:39+00:00",
+ "generated_at": "2026-12-23T19:44:54+00:00",
  "runs": [
   {
    "date": "2026-12-24",
@@ -191,15 +191,11 @@
   {
    "date": "2026-12-23",
    "market": "上櫃",
-   "status": "nodata",
+   "status": "ok",
    "tried": [
     {
      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F23&id=&response=json",
-     "error": "520 Server Error: <none> for url: https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F23&id=&response=json"
-    },
-    {
-     "url": "https://www.tpex.org.tw/web/stock/aftertrading/daily_close_quotes/stk_quote_result.php?l=zh-tw&o=json&d=115/12/23",
-     "rows": 0,
+     "rows": 861,
      "stat": "ok",
      "keys": [
       "date",
@@ -255,21 +251,19 @@
    ]
   }
  ],
- "errors": [
-  "2026-12-23 {'上市': 'ok', '上櫃': 'nodata'}"
- ],
+ "errors": [],
  "check": {
   "match": {
-   "上市": 0,
-   "上櫃": 0
+   "上市": 1080,
+   "上櫃": 861
   },
   "total": {
-   "上市": 0,
-   "上櫃": 0
+   "上市": 1080,
+   "上櫃": 861
   },
   "rate": {
-   "上市": null,
-   "上櫃": null
+   "上市": 1.0,
+   "上櫃": 1.0
   }
  }
 }
