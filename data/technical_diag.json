@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-23T19:44:54+00:00",
+ "generated_at": "2026-12-24T16:53:58+00:00",
  "runs": [
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "market": "上市",
    "status": "nodata",
    "tried": [
     {
-     "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261224&type=ALLBUT0999&response=json",
+     "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261225&type=ALLBUT0999&response=json",
      "rows": 0,
      "stat": "很抱歉，沒有符合條件的資料!",
      "keys": [
@@ -16,7 +16,7 @@
      ]
     },
     {
-     "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261224&type=ALLBUT0999",
+     "url": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date=20261225&type=ALLBUT0999",
      "rows": 0,
      "stat": "很抱歉，沒有符合條件的資料!",
      "keys": [
@@ -27,12 +27,12 @@
    ]
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "market": "上櫃",
    "status": "nodata",
    "tried": [
     {
-     "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F24&id=&response=json",
+     "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F25&id=&response=json",
      "rows": 0,
      "stat": "ok",
      "keys": [
@@ -87,7 +87,7 @@
      ]
     },
     {
-     "url": "https://www.tpex.org.tw/web/stock/aftertrading/daily_close_quotes/stk_quote_result.php?l=zh-tw&o=json&d=115/12/24",
+     "url": "https://www.tpex.org.tw/web/stock/aftertrading/daily_close_quotes/stk_quote_result.php?l=zh-tw&o=json&d=115/12/25",
      "rows": 0,
      "stat": "ok",
      "keys": [
@@ -144,13 +144,13 @@
    ]
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "market": "上市",
    "status": "ok",
    "tried": [
     {
-     "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261223&type=ALLBUT0999&response=json",
-     "rows": 1081,
+     "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261224&type=ALLBUT0999&response=json",
+     "rows": 1084,
      "stat": "OK",
      "keys": [
       "tables",
@@ -189,13 +189,13 @@
    ]
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "market": "上櫃",
    "status": "ok",
    "tried": [
     {
-     "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F23&id=&response=json",
-     "rows": 861,
+     "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/dailyQuotes?date=2026%2F12%2F24&id=&response=json",
+     "rows": 871,
      "stat": "ok",
      "keys": [
       "date",
@@ -254,12 +254,12 @@
  "errors": [],
  "check": {
   "match": {
-   "上市": 1080,
-   "上櫃": 861
+   "上市": 1083,
+   "上櫃": 871
   },
   "total": {
-   "上市": 1080,
-   "上櫃": 861
+   "上市": 1083,
+   "上櫃": 871
   },
   "rate": {
    "上市": 1.0,
